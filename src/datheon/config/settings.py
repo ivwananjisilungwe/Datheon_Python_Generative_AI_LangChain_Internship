@@ -2,10 +2,10 @@
 
 from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import Field, field_validator
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 
 class Settings(BaseSettings):
@@ -66,10 +66,10 @@ class Settings(BaseSettings):
     RATE_LIMIT_RPM: int = Field(default=60, description="Rate limit: requests per minute")
     DAILY_TOKEN_LIMIT: int = Field(default=1_000_000, description="Daily token budget")
 
-    ALLOWED_EXTENSIONS: set[str] = Field(
+    ALLOWED_EXTENSIONS: Annotated[set[str], NoDecode] = Field(
         default={".pdf", ".txt", ".md"}, description="Allowed file extensions"
     )
-    PERMITTED_DIRS: list[Path] = Field(
+    PERMITTED_DIRS: Annotated[list[Path], NoDecode] = Field(
         default=[Path("./sample_documents"), Path("./data")],
         description="Permitted base directories for file access",
     )
