@@ -1,0 +1,14 @@
+# TARGET environment spec (Python 3.12) — creation was BLOCKED on 2026-12-16
+# because repo.anaconda.com was unreachable (HTTP 000). Until it can be created,
+# the documented fallback is the existing Anaconda base env (Python 3.14.6);
+# foundation code runs there via lazy imports + mock providers.
+# See docs/DEPENDENCIES.md for evidence.
+name: datheon-genai
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -e ".[dev]"

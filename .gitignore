@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv-datheon-genai/
+
+# Conda
+conda-meta/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Vector databases
+chroma_db/
+faiss_index/
+*.index
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Datheon specific
+datasets/
+sample_documents/*.pdf
+sample_documents/*.txt
+!sample_documents/.gitkeep
+
+# Test outputs
+test_outputs/
+coverage.xml
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/

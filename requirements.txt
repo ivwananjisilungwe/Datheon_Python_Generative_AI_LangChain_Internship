@@ -1,0 +1,22 @@
+# Reproducible subset VERIFIED working in Anaconda base (Python 3.14.6) on 2026-12-16.
+# Full dependency intent lives in pyproject.toml. LLM SDKs that are blocked on
+# cp314 wheels are listed commented at the bottom — see docs/DEPENDENCIES.md.
+numpy==2.4.6
+pandas==3.0.3
+pydantic==2.13.4
+pydantic-settings==2.14.2
+python-dotenv==1.2.1
+streamlit==1.58.0
+fastapi==0.165.2
+uvicorn==0.40.0
+httpx==0.28.1
+protobuf==4.25.9
+# --- pending: install in Python 3.12 env / stable network (see docs/DEPENDENCIES.md)
+# google-generativeai==0.8.6   # blocked: grpcio has no cp314 wheel
+# openai==3.71.0               # dry-run resolves; install pending stable network
+# langchain==1.7.0
+# chromadb==1.5.9              # blocked: chroma-hnswlib build + network
+# faiss-cpu==1.16.1
+# sentence-transformers==4.1.0
+# duckduckgo-search==8.1.1     # blocked: lxml wheel download incomplete (network)
+# pypdf>=5.0.0
