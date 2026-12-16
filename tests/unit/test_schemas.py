@@ -7,13 +7,14 @@ from datheon.schemas.invoice import Invoice
 from datheon.schemas.resume import Resume
 
 VALID_INVOICE = {
-    "vendor_name": "ACME Ltd",
+    "supplier_name": "ACME Ltd",
     "invoice_number": "1042",
     "invoice_date": "2026-01-05",
     "currency": "USD",
     "line_items": [{"description": "Widgets", "quantity": 2, "unit_price": "10.00"}],
     "subtotal": "20.00",
     "tax": "0.00",
+    "discount": "0.00",
     "total": "20.00",
 }
 
@@ -34,12 +35,13 @@ def test_invoice_total_mismatch_rejected():
 @pytest.mark.unit
 def test_valid_resume():
     r = Resume.model_validate(
-        {"name": "A B", "email": "a@b.co", "skills": ["python"]}
+        {"full_name": "A B", "email": "a@b.co", "skills": ["python"]}
     )
-    assert r.name == "A B"
+    assert r.full_name == "A B"
 
 
 @pytest.mark.unit
 def test_resume_bad_email_rejected():
     with pytest.raises(ValidationError):
-        Resume.model_validate({"name": "A B", "email": "not-an-email"})
+        Resume.model_validate({"full_name": "A B", "email": "not-an-email"})
+

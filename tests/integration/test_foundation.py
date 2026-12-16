@@ -20,7 +20,7 @@ def test_task1_extractor_mock_end_to_end():
     assert isinstance(provider, MockProvider)
     provider.register_canned("Invoice", mock_invoice_payload())
     invoice = extract_invoice_sync(SAMPLE_INVOICE_TEXT, provider)
-    assert invoice.vendor_name == "ACME Ltd"
+    assert invoice.supplier_name == "ACME Ltd"
     assert invoice.invoice_number == "1042"
     assert len(provider.calls) == 1
 

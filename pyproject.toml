@@ -125,6 +125,7 @@ ignore = [
     "E501",
     "TRY003",
     "PLR2004",
+    "TRY300",
 ]
 per-file-ignores = { "tests/*" = ["S101", "S106"] }
 

@@ -17,7 +17,7 @@ def canned_invoice_provider() -> MockProvider:
     p.register_canned(
         "Invoice",
         {
-            "vendor_name": "ACME Ltd",
+            "supplier_name": "ACME Ltd",
             "invoice_number": "1042",
             "invoice_date": "2026-01-05",
             "currency": "USD",
@@ -26,6 +26,7 @@ def canned_invoice_provider() -> MockProvider:
             ],
             "subtotal": "20.00",
             "tax": "0.00",
+            "discount": "0.00",
             "total": "20.00",
         },
     )
@@ -38,8 +39,8 @@ def test_mock_structured_roundtrip():
     p = canned_invoice_provider()
     invoice = asyncio.run(p.complete_structured("extract", Invoice))
     assert isinstance(invoice, Invoice)
-    assert invoice.vendor_name == "ACME Ltd"
-    assert invoice.total == invoice.subtotal + invoice.tax
+    assert invoice.supplier_name == "ACME Ltd"
+    assert invoice.total == invoice.subtotal + invoice.tax - invoice.discount
 
 
 @pytest.mark.unit
@@ -80,7 +81,7 @@ def test_resume_schema_via_mock():
     p.register_canned(
         "Resume",
         {
-            "name": "Test Person",
+            "full_name": "Test Person",
             "email": "test@example.com",
             "phone": None,
             "skills": ["python"],
@@ -90,3 +91,4 @@ def test_resume_schema_via_mock():
     )
     resume = asyncio.run(p.complete_structured("extract", Resume))
     assert resume.email == "test@example.com"
+

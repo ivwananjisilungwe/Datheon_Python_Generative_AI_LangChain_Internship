@@ -15,19 +15,20 @@ from datheon.schemas.resume import Resume
 
 SAMPLE_INVOICE_TEXT = (
     "ACME Ltd, Invoice #1042, dated 2026-01-05. Widgets x2 @ 10.00. "
-    "Subtotal 20.00, Tax 0.00, Total 20.00 USD."
+    "Subtotal 20.00, Tax 0.00, Discount 0.00, Total 20.00 USD."
 )
 
 
 def mock_invoice_payload() -> dict:
     return {
-        "vendor_name": "ACME Ltd",
+        "supplier_name": "ACME Ltd",
         "invoice_number": "1042",
         "invoice_date": "2026-01-05",
         "currency": "USD",
         "line_items": [{"description": "Widgets", "quantity": 2, "unit_price": "10.00"}],
         "subtotal": Decimal("20.00"),
         "tax": Decimal("0.00"),
+        "discount": Decimal("0.00"),
         "total": Decimal("20.00"),
     }
 
