@@ -1,9 +1,10 @@
-"""Provider factory: selects Gemini/OpenAI/Mock from Settings."""
+"""Provider factory: selects Gemini/OpenAI/NVIDIA/Mock from Settings."""
 
 from datheon.config.settings import Settings, get_settings
 from datheon.providers.base import AbstractProvider, ProviderError
 from datheon.providers.gemini import GeminiProvider
 from datheon.providers.mock import MockProvider
+from datheon.providers.nvidia import NVIDIAProvider
 from datheon.providers.openai import OpenAIProvider
 
 
@@ -19,7 +20,7 @@ def get_provider(  # noqa: PLR0913 - explicit provider-selection options
     """Return a provider instance.
 
     Args:
-        provider: Override Settings.LLM_PROVIDER ("gemini"|"openai"|"mock").
+        provider: Override Settings.LLM_PROVIDER ("gemini"|"openai"|"nvidia"|"mock").
         mock: Force the deterministic mock provider (tests/offline).
         settings: Settings instance (defaults to cached get_settings()).
         model: Model override (defaults to the provider's Settings model).
@@ -47,6 +48,12 @@ def get_provider(  # noqa: PLR0913 - explicit provider-selection options
         return OpenAIProvider(
             model=model or s.OPENAI_MODEL,
             api_key=s.OPENAI_API_KEY or None,
+            timeout_seconds=timeout,
+        )
+    if name == "nvidia":
+        return NVIDIAProvider(
+            model=model or s.NVIDIA_MODEL,
+            api_key=s.NVIDIA_API_KEY or None,
             timeout_seconds=timeout,
         )
     raise ProviderError(f"Unknown provider: {name!r}", provider=str(name))

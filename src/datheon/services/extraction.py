@@ -42,7 +42,7 @@ _DOCUMENT_TYPES: dict[str, DocumentType] = {
     "resume": DocumentType.RESUME,
 }
 _SCHEMA_CLASSES: dict[str, type[BaseModel]] = {"invoice": Invoice, "resume": Resume}
-_PROVIDERS = {"mock", "gemini", "openai"}
+_PROVIDERS = {"mock", "gemini", "openai", "nvidia"}
 _STRATEGIES = {"zero_shot", "few_shot"}
 
 

@@ -6,9 +6,11 @@ learning programme lives in `Datheon_GenAI_Personal_Study`).
 
 ## Mission status
 
-**IMPLEMENTED OFFLINE — LIVE VERIFICATION PENDING** (genuine Gemini gate
-blocked on a free key + model verification; LangChain genuinely executes;
-see `docs/TASK1.md`).
+**IMPLEMENTED OFFLINE — LIVE VERIFICATION PENDING (NVIDIA timeout on complex tasks)**
+All offline/mock engineering complete. NVIDIA Nemotron 3 Ultra tested but
+times out on complex structured extraction (>60s per request). Genuine
+Gemini gate blocked on free key + model verification; LangChain genuinely
+executes; see `docs/TASK1.md`.
 
 ## Branches & base
 
@@ -40,16 +42,26 @@ see `docs/TASK1.md`).
 
 ## Blockers (exact)
 
-1. `GEMINI_API_KEY` empty in local `.env` → genuine Gemini requests cannot run.
-2. `GEMINI_MODEL=gemini-1.5-flash` (placeholder default) is not on Google's
+1. **NVIDIA Nemotron 3 Ultra (`stepfun-ai/step-5-preview`) times out on complex structured extraction tasks** (>60s per request with full pipeline). Works for simple text completion (<2s). This is the primary blocker for genuine verification.
+
+2. `GEMINI_API_KEY` empty in local `.env` → genuine Gemini requests cannot run (fallback option if NVIDIA timeout cannot be resolved).
+
+3. `GEMINI_MODEL=gemini-1.5-flash` (placeholder default) is not on Google's
    Dec 2026 free-tier list → user must pick a currently-free model ID in
    AI Studio once a key exists. No ID was guessed/hardcoded.
-3. `openai` SDK not installed (by design, K0); OpenAI boundary raises an
-   actionable error. Gemini is the intended genuine path.
+
+4. `openai` SDK not installed (by design, K0); OpenAI boundary raises an
+   actionable error. Gemini is the intended genuine path if NVIDIA timeout cannot be resolved.
 
 ## Next actions (in order)
 
-1. User adds free key + verified model to `.env` (`docs/TASK1.md` procedure).
-2. Run genuine invoice + resume CLI; run genuine evaluation `--strategy both`.
-3. Update gate table/results in `docs/TASK1.md`; commit; integrate toward
+**Primary (recommended):** Switch to Gemini for genuine verification
+1. User adds free key + verified model to `.env` (`docs/TASK1.md` procedure: get key from AI Studio, pick free Flash/Flash-Lite model).
+2. Set `LLM_PROVIDER=gemini` in `.env`.
+6. Run genuine invoice + resume CLI; run genuine evaluation `--strategy both`.
+7. Update gate table/results in `docs/TASK1.md`; commit; integrate toward
    `main` per repo policy. Do not start Task 2 without authorization.
+
+**Alternative (if NVIDIA must be used):**
+- Investigate NVIDIA API timeout settings / simpler prompts / shorter timeouts
+- Would require significant prompt engineering to fit within timeout limits

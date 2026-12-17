@@ -39,7 +39,7 @@ class ExtractionMetadata(BaseModel):
     @field_validator("provider")
     @classmethod
     def validate_provider(cls, v: str) -> str:
-        allowed = {"gemini", "openai", "mock"}
+        allowed = {"gemini", "openai", "mock", "nvidia"}
         if v not in allowed:
             raise ValueError(f"Provider must be one of {allowed}")
         return v

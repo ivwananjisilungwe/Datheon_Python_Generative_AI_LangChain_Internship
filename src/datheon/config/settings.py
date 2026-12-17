@@ -25,9 +25,9 @@ class Settings(BaseSettings):
     # =========================================================================
     # LLM Provider Configuration
     # =========================================================================
-    LLM_PROVIDER: Literal["gemini", "openai", "mock"] = Field(
+    LLM_PROVIDER: Literal["gemini", "openai", "nvidia", "mock"] = Field(
         default="gemini",
-        description="Primary LLM provider: gemini, openai, or mock (for testing)",
+        description="Primary LLM provider: gemini, openai, nvidia, or mock (for testing)",
     )
 
     GEMINI_API_KEY: str = Field(default="", description="Google Gemini API key")
@@ -35,6 +35,9 @@ class Settings(BaseSettings):
 
     OPENAI_API_KEY: str = Field(default="", description="OpenAI API key")
     OPENAI_MODEL: str = Field(default="gpt-4o-mini", description="OpenAI model name")
+
+    NVIDIA_API_KEY: str = Field(default="", description="NVIDIA API key")
+    NVIDIA_MODEL: str = Field(default="stepfun-ai/step-5-preview", description="NVIDIA model name")
 
     # =========================================================================
     # Optional Enhanced Tools
@@ -132,11 +135,17 @@ class Settings(BaseSettings):
         return bool(self.OPENAI_API_KEY and self.OPENAI_API_KEY != "your-openai-key-here")
 
     @property
+    def has_nvidia_key(self) -> bool:
+        return bool(self.NVIDIA_API_KEY and self.NVIDIA_API_KEY != "your-nvidia-key-here")
+
+    @property
     def has_live_provider(self) -> bool:
         if self.LLM_PROVIDER == "gemini":
             return self.has_gemini_key
         if self.LLM_PROVIDER == "openai":
             return self.has_openai_key
+        if self.LLM_PROVIDER == "nvidia":
+            return self.has_nvidia_key
         return False  # mock provider
 
     @property

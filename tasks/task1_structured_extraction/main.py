@@ -40,6 +40,7 @@ Providers:
   mock    Deterministic offline mock (labelled; --mock-scenario simulates failures)
   gemini  Google Gemini via google-genai (needs GEMINI_API_KEY in .env; K0 free tier)
   openai  OpenAI (needs OPENAI_API_KEY; not used for paid calls in this internship)
+  nvidia  NVIDIA Nemotron via integrate.api.nvidia.com (needs NVIDIA_API_KEY in .env)
 
 Exit codes: 0 valid | 2 validation failed | 1 error
         """,
@@ -47,7 +48,7 @@ Exit codes: 0 valid | 2 validation failed | 1 error
     parser.add_argument("--type", choices=["invoice", "resume"], required=True, help="Document type")
     parser.add_argument("--input", required=True, help="Input file path (or direct text with --text)")
     parser.add_argument("--text", action="store_true", help="Treat --input as direct text, not a path")
-    parser.add_argument("--provider", choices=["mock", "gemini", "openai"], default="mock", help="LLM provider (default: mock)")
+    parser.add_argument("--provider", choices=["mock", "gemini", "openai", "nvidia"], default="mock", help="LLM provider (default: mock)")
     parser.add_argument("--model", help="Model override (default: Settings model for the provider)")
     parser.add_argument("--strategy", choices=["zero_shot", "few_shot"], default="few_shot", help="Prompt strategy (default: few_shot)")
     parser.add_argument("--max-retries", type=int, default=3, help="Bounded retry attempts, 0-5 (default: 3)")
