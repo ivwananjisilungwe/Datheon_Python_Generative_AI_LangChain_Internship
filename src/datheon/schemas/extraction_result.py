@@ -7,6 +7,9 @@ from typing import Any
 
 from pydantic import BaseModel, Field, field_validator
 
+from datheon.schemas.invoice import Invoice
+from datheon.schemas.resume import Resume
+
 
 class DocumentType(StrEnum):
     INVOICE = "invoice"
@@ -46,15 +49,21 @@ class ExtractionResult(BaseModel):
     """Complete extraction result with metadata."""
 
     document_type: DocumentType
-    data: Any  # Invoice or Resume model
+    data: Invoice | Resume | None  # None when extraction failed validation
     metadata: ExtractionMetadata
 
     def model_dump_json(self, **kwargs) -> str:
         return super().model_dump_json(**kwargs)
 
     def to_json_file(self, path: str) -> None:
-        """Write result to JSON file with pretty formatting."""
-        with Path(path).open("w", encoding="utf-8") as f:
+        """Write result to JSON file with pretty formatting.
+
+        Callers handling untrusted paths must validate containment first
+        (the extraction service does, via ``PERMITTED_DIRS``).
+        """
+        target = Path(path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("w", encoding="utf-8") as f:
             json.dump(self.model_dump(mode="json"), f, indent=2, ensure_ascii=False)
 
 

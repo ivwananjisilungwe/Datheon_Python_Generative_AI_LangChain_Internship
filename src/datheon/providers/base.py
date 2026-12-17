@@ -26,6 +26,10 @@ class AbstractProvider[T: BaseModel](ABC):
         self.model = model
         self.api_key = api_key
         self.kwargs = kwargs
+        # Token usage from the most recent genuine call (None until a call
+        # returns it). Never fabricated — providers set this only from
+        # real API responses.
+        self.last_usage: dict | None = None
 
     @abstractmethod
     async def complete_structured(
@@ -50,6 +54,26 @@ class AbstractProvider[T: BaseModel](ABC):
             ProviderError: On API error or validation failure
         """
         ...
+
+    async def complete_text(
+        self,
+        prompt: str,  # noqa: ARG002 - interface signature
+        temperature: float = 0.1,  # noqa: ARG002
+        max_tokens: int | None = None,  # noqa: ARG002
+        schema: type[BaseModel] | None = None,  # noqa: ARG002
+    ) -> str:
+        """Raw text completion (used by the parse/validate/repair pipeline).
+
+        ``schema`` is an optional hint (the mock uses it to pick a canned
+        payload shape; genuine providers may ignore it). The default raises
+        ``ProviderError``; providers that support raw text override it.
+        Structured-only providers remain usable via
+        :meth:`complete_structured` (backward compatibility).
+        """
+        raise ProviderError(
+            f"{type(self).__name__} does not support raw text completion",
+            provider=self.get_provider_name(),
+        )
 
     @abstractmethod
     def stream_text(

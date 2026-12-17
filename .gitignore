@@ -73,6 +73,7 @@ sample_documents/*.txt
 
 # Test outputs
 test_outputs/
+outputs/
 coverage.xml
 
 # Temporary files

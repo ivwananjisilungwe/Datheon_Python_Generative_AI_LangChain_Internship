@@ -1,0 +1,373 @@
+{
+  "$defs": {
+    "Certification": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "description": "Certification name",
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "issuer": {
+          "description": "Issuing organization",
+          "minLength": 1,
+          "title": "Issuer",
+          "type": "string"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Year obtained",
+          "title": "Year"
+        },
+        "expiry": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Expiry date if applicable",
+          "title": "Expiry"
+        }
+      },
+      "required": [
+        "name",
+        "issuer"
+      ],
+      "title": "Certification",
+      "type": "object"
+    },
+    "Education": {
+      "additionalProperties": false,
+      "properties": {
+        "institution": {
+          "description": "Educational institution name",
+          "minLength": 1,
+          "title": "Institution",
+          "type": "string"
+        },
+        "degree": {
+          "description": "Degree or qualification",
+          "minLength": 1,
+          "title": "Degree",
+          "type": "string"
+        },
+        "field_of_study": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Field of study/major",
+          "title": "Field Of Study"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Graduation year or period",
+          "title": "Year"
+        },
+        "grade": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Grade/GPA if applicable",
+          "title": "Grade"
+        }
+      },
+      "required": [
+        "institution",
+        "degree"
+      ],
+      "title": "Education",
+      "type": "object"
+    },
+    "Experience": {
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "description": "Job title/position",
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "company": {
+          "description": "Company/organization name",
+          "minLength": 1,
+          "title": "Company",
+          "type": "string"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Work location",
+          "title": "Location"
+        },
+        "start": {
+          "description": "Start date/period as written in CV",
+          "minLength": 1,
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "End date/period, None if current",
+          "title": "End"
+        },
+        "description": {
+          "default": "",
+          "description": "Role description and achievements",
+          "title": "Description",
+          "type": "string"
+        },
+        "skills_used": {
+          "description": "Skills used in this role",
+          "items": {
+            "type": "string"
+          },
+          "title": "Skills Used",
+          "type": "array"
+        }
+      },
+      "required": [
+        "title",
+        "company",
+        "start"
+      ],
+      "title": "Experience",
+      "type": "object"
+    },
+    "Language": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "description": "Language name",
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "proficiency": {
+          "default": "",
+          "description": "Proficiency level (e.g., Native, Fluent, Intermediate)",
+          "title": "Proficiency",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Language",
+      "type": "object"
+    },
+    "Project": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "description": "Project name",
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "description": "Project description",
+          "title": "Description",
+          "type": "string"
+        },
+        "technologies": {
+          "description": "Technologies used",
+          "items": {
+            "type": "string"
+          },
+          "title": "Technologies",
+          "type": "array"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Project URL if applicable",
+          "title": "Url"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Project",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Validated resume fields extracted from unstructured text.",
+  "properties": {
+    "full_name": {
+      "description": "Full name",
+      "minLength": 1,
+      "title": "Full Name",
+      "type": "string"
+    },
+    "email": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Email address if present in the document",
+      "title": "Email"
+    },
+    "phone": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Phone number",
+      "title": "Phone"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Current location (city, country)",
+      "title": "Location"
+    },
+    "professional_summary": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Professional summary/objective",
+      "title": "Professional Summary"
+    },
+    "technical_skills": {
+      "description": "Technical skills",
+      "items": {
+        "type": "string"
+      },
+      "title": "Technical Skills",
+      "type": "array"
+    },
+    "soft_skills": {
+      "description": "Soft skills",
+      "items": {
+        "type": "string"
+      },
+      "title": "Soft Skills",
+      "type": "array"
+    },
+    "education": {
+      "description": "Education records",
+      "items": {
+        "$ref": "#/$defs/Education"
+      },
+      "title": "Education",
+      "type": "array"
+    },
+    "experience": {
+      "description": "Work experience",
+      "items": {
+        "$ref": "#/$defs/Experience"
+      },
+      "title": "Experience",
+      "type": "array"
+    },
+    "projects": {
+      "description": "Projects",
+      "items": {
+        "$ref": "#/$defs/Project"
+      },
+      "title": "Projects",
+      "type": "array"
+    },
+    "certifications": {
+      "description": "Certifications",
+      "items": {
+        "$ref": "#/$defs/Certification"
+      },
+      "title": "Certifications",
+      "type": "array"
+    },
+    "languages": {
+      "description": "Languages",
+      "items": {
+        "$ref": "#/$defs/Language"
+      },
+      "title": "Languages",
+      "type": "array"
+    }
+  },
+  "required": [
+    "full_name"
+  ],
+  "title": "Resume",
+  "type": "object"
+}

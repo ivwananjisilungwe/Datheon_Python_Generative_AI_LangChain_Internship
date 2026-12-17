@@ -70,7 +70,12 @@ class Settings(BaseSettings):
         default={".pdf", ".txt", ".md"}, description="Allowed file extensions"
     )
     PERMITTED_DIRS: Annotated[list[Path], NoDecode] = Field(
-        default=[Path("./sample_documents"), Path("./data")],
+        default=[
+            Path("./sample_documents"),
+            Path("./data"),
+            Path("./examples"),
+            Path("./outputs"),
+        ],
         description="Permitted base directories for file access",
     )
 

@@ -84,7 +84,7 @@ def test_resume_schema_via_mock():
             "full_name": "Test Person",
             "email": "test@example.com",
             "phone": None,
-            "skills": ["python"],
+            "technical_skills": ["python"],
             "experience": [],
             "education": [],
         },

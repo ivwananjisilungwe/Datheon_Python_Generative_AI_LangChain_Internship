@@ -29,7 +29,7 @@ dependencies = [
     "python-dotenv>=1.0",
 
     # LLM Providers
-    "google-generativeai==0.8.6",
+    "google-genai>=3.0",  # current Gemini SDK (verified installed: 3.11.1)
     "openai==3.71.0",
 
     # LangChain ecosystem

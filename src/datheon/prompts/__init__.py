@@ -1,5 +1,27 @@
-"""Prompt templates (Task 1). Full Jinja templates arrive in DATHEON-GENAI-01."""
+"""Prompt templates (Task 1). Genuine LangChain builder + labelled fallback."""
 
-from .templates import invoice_prompt, resume_prompt
+from .langchain_prompts import (
+    FallbackPromptBuilder,
+    LangChainPromptBuilder,
+    get_prompt_bundle,
+    langchain_available,
+)
+from .templates import (
+    PROMPT_VERSION,
+    PromptBundle,
+    get_prompt_template,
+    invoice_prompt,
+    resume_prompt,
+)
 
-__all__ = ["invoice_prompt", "resume_prompt"]
+__all__ = [
+    "PROMPT_VERSION",
+    "FallbackPromptBuilder",
+    "LangChainPromptBuilder",
+    "PromptBundle",
+    "get_prompt_bundle",
+    "get_prompt_template",
+    "invoice_prompt",
+    "langchain_available",
+    "resume_prompt",
+]

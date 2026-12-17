@@ -17,7 +17,7 @@ def test_defaults_load_without_env_file():
     assert s.LLM_PROVIDER == "gemini"
     assert s.GEMINI_MODEL == "gemini-1.5-flash"
     assert ".pdf" in s.ALLOWED_EXTENSIONS
-    assert len(s.PERMITTED_DIRS) == 2
+    assert len(s.PERMITTED_DIRS) == 4  # sample_documents, data, examples, outputs
 
 
 @pytest.mark.unit

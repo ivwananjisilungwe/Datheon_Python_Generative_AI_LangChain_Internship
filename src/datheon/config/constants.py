@@ -43,7 +43,7 @@ INJECTION_PATTERNS = [
 # Paths
 DEFAULT_CHROMA_DIR = "./chroma_db"
 DEFAULT_FAISS_DIR = "./faiss_index"
-DEFAULT_PERMITTED_DIRS = ["./sample_documents", "./data"]
+DEFAULT_PERMITTED_DIRS = ["./sample_documents", "./data", "./examples", "./outputs"]
 
 # Timeouts
 DEFAULT_API_TIMEOUT = 60  # seconds

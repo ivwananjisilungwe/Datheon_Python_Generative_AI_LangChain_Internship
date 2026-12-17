@@ -1,0 +1,231 @@
+{
+  "$defs": {
+    "LineItem": {
+      "additionalProperties": false,
+      "description": "One invoice line item. ``amount`` is calculated, never extracted.",
+      "properties": {
+        "description": {
+          "description": "Line item description",
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "quantity": {
+          "default": 1,
+          "description": "Quantity of items",
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "integer"
+        },
+        "unit_price": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Unit price per item",
+          "title": "Unit Price"
+        },
+        "discount": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "default": "0",
+          "description": "Discount amount per line item",
+          "title": "Discount"
+        }
+      },
+      "required": [
+        "description",
+        "unit_price"
+      ],
+      "title": "LineItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Validated invoice fields extracted from unstructured text.",
+  "properties": {
+    "invoice_number": {
+      "description": "Invoice number",
+      "minLength": 1,
+      "title": "Invoice Number",
+      "type": "string"
+    },
+    "invoice_date": {
+      "description": "Invoice issue date",
+      "format": "date",
+      "title": "Invoice Date",
+      "type": "string"
+    },
+    "due_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Payment due date",
+      "title": "Due Date"
+    },
+    "supplier_name": {
+      "description": "Supplier/vendor name",
+      "minLength": 1,
+      "title": "Supplier Name",
+      "type": "string"
+    },
+    "supplier_address": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Supplier address",
+      "title": "Supplier Address"
+    },
+    "customer_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Customer name",
+      "title": "Customer Name"
+    },
+    "customer_address": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Customer address",
+      "title": "Customer Address"
+    },
+    "currency": {
+      "default": "USD",
+      "description": "ISO 4217 currency code",
+      "maxLength": 3,
+      "minLength": 3,
+      "title": "Currency",
+      "type": "string"
+    },
+    "line_items": {
+      "description": "Invoice line items",
+      "items": {
+        "$ref": "#/$defs/LineItem"
+      },
+      "minItems": 1,
+      "title": "Line Items",
+      "type": "array"
+    },
+    "subtotal": {
+      "anyOf": [
+        {
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+          "type": "string"
+        }
+      ],
+      "description": "Subtotal before tax and discounts",
+      "title": "Subtotal"
+    },
+    "tax": {
+      "anyOf": [
+        {
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+          "type": "string"
+        }
+      ],
+      "default": "0",
+      "description": "Tax amount",
+      "title": "Tax"
+    },
+    "discount": {
+      "anyOf": [
+        {
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+          "type": "string"
+        }
+      ],
+      "default": "0",
+      "description": "Total discount amount",
+      "title": "Discount"
+    },
+    "total": {
+      "anyOf": [
+        {
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+          "type": "string"
+        }
+      ],
+      "description": "Invoice total amount",
+      "title": "Total"
+    },
+    "payment_terms": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Payment terms description",
+      "title": "Payment Terms"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "line_items",
+    "subtotal",
+    "total"
+  ],
+  "title": "Invoice",
+  "type": "object"
+}

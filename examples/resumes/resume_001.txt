@@ -1,0 +1,30 @@
+Mutinta Banda
+Lusaka, Zambia
+Email: mutinta.banda@example.com
+Phone: +260 977 123 456
+
+Professional Summary
+Computer Science graduate with experience building Python data-processing
+tools and small web applications for campus projects.
+
+Technical Skills
+Python, SQL, Git, Linux, HTML, CSS, JavaScript
+
+Experience
+Software Engineering Intern, ZamTech Solutions, Lusaka (2025-present)
+- Built internal reporting scripts in Python and SQL.
+- Wrote unit tests and fixed defects in a Flask service.
+
+Projects
+Campus Timetable Helper
+- Parsed timetable data into a printable weekly schedule.
+- Technologies: Python, pandas
+
+Education
+BSc Computer Science, Mulungushi University (2022-2026)
+
+Certifications
+Google IT Support Certificate, 2025
+
+Languages
+English (Fluent), Bemba (Native)
