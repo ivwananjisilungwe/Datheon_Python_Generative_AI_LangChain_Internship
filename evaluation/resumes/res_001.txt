@@ -1,0 +1,35 @@
+Chanda Mwila
+Lusaka, Zambia
+Email: chanda.mwila@example.com
+Phone: +260 977 555 010
+
+Professional Summary
+Software developer with delivery experience in Python web services and reporting tools.
+
+Technical Skills
+Python, SQL, Git, Django
+
+Soft Skills
+Communication, Teamwork
+
+Experience
+Software Developer, ZamSoft Labs, Lusaka (2022 - present)
+- Built reporting services and maintained a Django API.
+Skills: Python, Django, SQL
+
+Education
+BSc Computer Science, Copperbelt University (2021)
+Field: Computer Science
+Grade: Merit
+
+Projects
+Library System
+- Catalogue and loans for a school library.
+Technologies: Python, SQLite
+
+Certifications
+AWS Certified Cloud Practitioner, Amazon (2024)
+
+Languages
+English (Fluent)
+Bemba (Native)

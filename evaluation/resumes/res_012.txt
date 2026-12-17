@@ -1,0 +1,41 @@
+Samuel Adeyemi
+Lagos, Nigeria
+Email: samuel.adeyemi@example.com
+Phone: +234 80 5555 0142
+
+Professional Summary
+Backend engineer focused on payments reliability and developer tooling.
+
+Technical Skills
+Python, PostgreSQL, Redis, Docker
+
+Soft Skills
+Mentoring, Incident response
+
+Experience
+Backend Engineer, PayBridge, Lagos (2018 - 2021)
+- Built settlement jobs.
+Skills: Python, PostgreSQL
+Senior Backend Engineer, PayBridge, Lagos (2021 - 2023)
+- Owned payouts service.
+Skills: Python, Redis
+Staff Engineer, NorthPay, Lagos (2023 - present)
+- Platform reliability programme.
+Skills: Docker, PostgreSQL
+
+Education
+BSc Systems Engineering, University of Lagos (2016)
+Field: Systems Engineering
+
+Projects
+Open Ledger
+- Double-entry ledger library.
+Technologies: Python
+URL: https://example.com/open-ledger
+
+Certifications
+Certified Kubernetes Application Developer, CNCF (2023)
+
+Languages
+English (Native)
+Yoruba (Fluent)

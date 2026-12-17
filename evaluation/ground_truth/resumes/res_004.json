@@ -1,0 +1,47 @@
+{
+  "full_name": "Peter Lungu",
+  "email": "peter.lungu@example.com",
+  "phone": null,
+  "location": "Lusaka, Zambia",
+  "professional_summary": null,
+  "technical_skills": [
+    "Python",
+    "Excel",
+    "Customer support"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "University of Lusaka",
+      "degree": "BSc Information Technology",
+      "field_of_study": "Information Technology",
+      "year": "2023",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Store Assistant",
+      "company": "MarketWorld Stores",
+      "location": "Lusaka",
+      "start": "2019",
+      "end": null,
+      "description": "Handled stock and customer queries.",
+      "skills_used": []
+    },
+    {
+      "title": "Developer Trainee",
+      "company": "ZamSoft Labs",
+      "location": "Lusaka",
+      "start": "2023",
+      "end": "2024",
+      "description": "Shadowed engineers and fixed small defects.",
+      "skills_used": [
+        "Python"
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": []
+}

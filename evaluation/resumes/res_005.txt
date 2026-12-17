@@ -1,0 +1,29 @@
+Naledi Kumwenda
+Lusaka, Zambia
+Email: naledi.kumwenda@example.com
+Phone: +260 955 341 207
+
+Professional Summary
+Data analyst producing regulatory and management reports for a commercial bank.
+
+Technical Skills
+SQL, Power BI, Python, Excel
+
+Soft Skills
+Stakeholder communication
+
+Experience
+Data Analyst, Lusaka Commercial Bank, Lusaka (2021 - present)
+- Automated daily branch performance reports.
+Skills: SQL, Power BI
+
+Education
+BSc Statistics, University of Zambia (2020)
+Field: Statistics
+
+Certifications
+Microsoft Power BI Data Analyst, Microsoft (2023)
+
+Languages
+English (Fluent)
+Nyanja (Native)

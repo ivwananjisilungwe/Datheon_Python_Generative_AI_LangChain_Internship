@@ -1,0 +1,53 @@
+{
+  "full_name": "Angela Nyirenda",
+  "email": "angela.nyirenda@example.com",
+  "phone": null,
+  "location": "Lusaka, Zambia",
+  "professional_summary": "Registered nurse with ward and clinic experience.",
+  "technical_skills": [
+    "Patient assessment",
+    "Wound care"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Levy Mwanawasa School of Nursing",
+      "degree": "Diploma in Nursing",
+      "field_of_study": null,
+      "year": "2018",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Nurse",
+      "company": "Riverside Clinic",
+      "location": "Lusaka",
+      "start": "2019",
+      "end": "2022",
+      "description": "Ran outpatient triage.",
+      "skills_used": []
+    },
+    {
+      "title": "Nurse",
+      "company": "City General Hospital",
+      "location": "Lusaka",
+      "start": "2021",
+      "end": "present",
+      "description": "Ward nursing and discharge planning.",
+      "skills_used": []
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "Nyanja",
+      "proficiency": "Fluent"
+    }
+  ]
+}

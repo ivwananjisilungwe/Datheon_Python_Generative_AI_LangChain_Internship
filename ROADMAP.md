@@ -58,7 +58,7 @@
 - Provider abstraction with Gemini/OpenAI + mock
 - Pydantic schemas for Invoice & Resume extraction
 - Jinja2 prompt templates with few-shot examples
-- Independent CLI: `python -m tasks.task1_extractor.main`
+- Independent CLI: `python -m tasks.task1_structured_extraction` (foundation smoke remains at `tasks.task1_extractor.main`)
 
 ### Deliverables
 ```
@@ -80,12 +80,12 @@ sample_documents/
 ```
 
 ### Acceptance Criteria
-- [ ] Mock provider returns deterministic structured output
-- [ ] Live Gemini produces valid JSON matching schema
-- [ ] CLI extracts invoice fields (vendor, date, line_items, total)
-- [ ] CLI extracts resume fields (name, email, skills, experience)
-- [ ] All unit tests pass (`pytest -m unit`)
-- [ ] Integration test passes with mock (`pytest -m integration`)
+- [x] Mock provider returns deterministic structured output
+- [ ] Live Gemini produces valid JSON matching schema — **pending free key + model verification** (see `docs/TASK1.md`)
+- [x] CLI extracts invoice fields (supplier, date, line_items, total) via the mock pipeline end-to-end
+- [x] CLI extracts resume fields (name, email, skills, experience) via the mock pipeline end-to-end
+- [x] All unit tests pass (`pytest -m unit`)
+- [x] Integration test passes with mock (`pytest -m integration`)
 
 ---
 

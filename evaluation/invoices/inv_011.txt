@@ -1,0 +1,14 @@
+Summit Books Ltd
+8 Libala Road, Lusaka, Zambia
+
+INVOICE SB-19
+Date: 5 January 2026
+
+Billed to: Hillcrest School
+
+Items:
+- Textbooks x8 @ USD 12.50
+
+Subtotal: USD 100.00
+Tax: USD 5.00
+Total: USD 105.00

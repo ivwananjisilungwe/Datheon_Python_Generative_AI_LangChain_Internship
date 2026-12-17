@@ -1,0 +1,44 @@
+{
+  "full_name": "Ruth Banda",
+  "email": "ruth.banda@example.com",
+  "phone": null,
+  "location": "Kabwe, Zambia",
+  "professional_summary": null,
+  "technical_skills": [
+    "Python",
+    "SQLite",
+    "Git"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Mulungushi University",
+      "degree": "BSc Computer Science",
+      "field_of_study": "Computer Science",
+      "year": "2025",
+      "grade": null
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "name": "Club Savings Tracker",
+      "description": "Group savings ledger with monthly reports.",
+      "technologies": [
+        "Python",
+        "SQLite"
+      ],
+      "url": null
+    },
+    {
+      "name": "Bus Route Planner",
+      "description": "Static route lookup for town buses.",
+      "technologies": [
+        "JavaScript"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [],
+  "languages": []
+}

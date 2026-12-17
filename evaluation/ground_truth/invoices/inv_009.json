@@ -1,0 +1,23 @@
+{
+  "supplier_name": "Thames Office Ltd",
+  "invoice_number": "TH-12",
+  "invoice_date": "2026-04-03",
+  "due_date": "2026-05-03",
+  "supplier_address": "22 King Street, London, UK",
+  "customer_name": "North Legal LLP",
+  "customer_address": null,
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Legal pads (pack)",
+      "quantity": 25,
+      "unit_price": "6.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "150.00",
+  "tax": "0.00",
+  "discount": "0.00",
+  "total": "150.00",
+  "payment_terms": null
+}

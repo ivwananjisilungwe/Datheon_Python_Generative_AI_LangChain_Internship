@@ -1,0 +1,44 @@
+{
+  "full_name": "Brian Phiri",
+  "email": null,
+  "phone": null,
+  "location": "Ndola, Zambia",
+  "professional_summary": null,
+  "technical_skills": [
+    "Lesson planning",
+    "Classroom management"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Zambian Open University",
+      "degree": "Diploma in Education",
+      "field_of_study": null,
+      "year": "2017",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Teacher",
+      "company": "Riverdale School",
+      "location": "Ndola",
+      "start": "2018",
+      "end": "2022",
+      "description": "Taught mathematics and science.",
+      "skills_used": []
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "Bemba",
+      "proficiency": "Native"
+    }
+  ]
+}

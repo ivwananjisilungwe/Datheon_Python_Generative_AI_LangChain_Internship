@@ -1,0 +1,58 @@
+{
+  "full_name": "Naledi Kumwenda",
+  "email": "naledi.kumwenda@example.com",
+  "phone": "+260 955 341 207",
+  "location": "Lusaka, Zambia",
+  "professional_summary": "Data analyst producing regulatory and management reports for a commercial bank.",
+  "technical_skills": [
+    "SQL",
+    "Power BI",
+    "Python",
+    "Excel"
+  ],
+  "soft_skills": [
+    "Stakeholder communication"
+  ],
+  "education": [
+    {
+      "institution": "University of Zambia",
+      "degree": "BSc Statistics",
+      "field_of_study": "Statistics",
+      "year": "2020",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Analyst",
+      "company": "Lusaka Commercial Bank",
+      "location": "Lusaka",
+      "start": "2021",
+      "end": "present",
+      "description": "Automated daily branch performance reports.",
+      "skills_used": [
+        "SQL",
+        "Power BI"
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Microsoft Power BI Data Analyst",
+      "issuer": "Microsoft",
+      "year": "2023",
+      "expiry": null
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "Nyanja",
+      "proficiency": "Native"
+    }
+  ]
+}

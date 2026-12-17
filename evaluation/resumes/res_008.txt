@@ -1,0 +1,31 @@
+David Osei
+Accra, Ghana
+Email: david.osei@example.com
+Phone: +233 24 555 0134
+
+Technical Skills
+JavaScript, React, TypeScript, CSS
+
+Experience
+Frontend Developer, WebWorks Studio, Accra (2020 - 2023)
+- Built marketing sites and dashboards.
+Skills: React
+Senior Frontend Developer, CloudNine Africa, Accra (2023 - present)
+- Leads the design-system work.
+Skills: TypeScript, React
+
+Education
+BSc Computer Science, University of Ghana (2019)
+Field: Computer Science
+
+Projects
+Shopfront Kit
+- Reusable storefront components.
+Technologies: React, TypeScript
+
+Certifications
+Meta Frontend Developer, Meta (2022)
+
+Languages
+English (Fluent)
+French (Intermediate)

@@ -1,0 +1,23 @@
+{
+  "supplier_name": "QuickPrint Shop",
+  "invoice_number": "QP-5",
+  "invoice_date": "2026-09-09",
+  "due_date": null,
+  "supplier_address": null,
+  "customer_name": null,
+  "customer_address": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Flyers (set)",
+      "quantity": 3,
+      "unit_price": "20.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "60.00",
+  "tax": "0.00",
+  "discount": "0.00",
+  "total": "60.00",
+  "payment_terms": null
+}

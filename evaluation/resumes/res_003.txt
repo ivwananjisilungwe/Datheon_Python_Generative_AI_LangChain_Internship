@@ -1,0 +1,22 @@
+Grace Tembo
+Kitwe, Zambia
+Email: grace.tembo@example.com
+Phone: +260 966 210 884
+
+Professional Summary
+Final-year computer science student interested in data tools and educational technology.
+
+Technical Skills
+Python, pandas, HTML, CSS
+
+Education
+BSc Computer Science, Copperbelt University (2024)
+Field: Computer Science
+
+Projects
+Study Planner
+- Weekly study schedule generator.
+Technologies: Python, pandas
+Quiz App
+- Multiple-choice quiz runner for revision.
+Technologies: JavaScript

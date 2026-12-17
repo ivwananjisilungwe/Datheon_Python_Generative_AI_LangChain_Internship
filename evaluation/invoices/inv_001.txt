@@ -1,0 +1,19 @@
+Northgate Stationery Ltd
+14 Market Street, Ndola, Zambia
+
+INVOICE NG-1001
+Date: 2026-01-15
+Due date: 2026-02-14
+
+Billed to: Copperbelt University
+Kitwe, Zambia
+
+Items:
+- A4 paper reams x20 @ USD 12.50
+- Printer ink cartridges x5 @ USD 30.00
+
+Subtotal: USD 400.00
+Tax: USD 40.00
+Total: USD 440.00
+
+Payment terms: Net 30

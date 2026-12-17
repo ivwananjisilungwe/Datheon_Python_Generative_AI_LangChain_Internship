@@ -1,0 +1,23 @@
+{
+  "supplier_name": "Summit Books Ltd",
+  "invoice_number": "SB-19",
+  "invoice_date": "2026-01-05",
+  "due_date": null,
+  "supplier_address": "8 Libala Road, Lusaka, Zambia",
+  "customer_name": "Hillcrest School",
+  "customer_address": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Textbooks",
+      "quantity": 8,
+      "unit_price": "12.50",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "100.00",
+  "tax": "5.00",
+  "discount": "0.00",
+  "total": "105.00",
+  "payment_terms": null
+}

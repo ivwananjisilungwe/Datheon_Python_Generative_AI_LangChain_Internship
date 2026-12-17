@@ -1,0 +1,29 @@
+{
+  "supplier_name": "Zambezi Wholesale Depot",
+  "invoice_number": "ZWD-88",
+  "invoice_date": "2026-03-11",
+  "due_date": null,
+  "supplier_address": null,
+  "customer_name": null,
+  "customer_address": null,
+  "currency": "ZMW",
+  "line_items": [
+    {
+      "description": "Maize meal 25kg",
+      "quantity": 20,
+      "unit_price": "300.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Sugar 10kg",
+      "quantity": 10,
+      "unit_price": "180.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "7200.00",
+  "tax": "1152.00",
+  "discount": "0.00",
+  "total": "8352.00",
+  "payment_terms": null
+}

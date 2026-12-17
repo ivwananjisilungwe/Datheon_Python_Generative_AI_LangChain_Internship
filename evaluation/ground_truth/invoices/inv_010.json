@@ -1,0 +1,29 @@
+{
+  "supplier_name": "Copperline Hardware",
+  "invoice_number": "CH-301",
+  "invoice_date": "2026-07-19",
+  "due_date": null,
+  "supplier_address": null,
+  "customer_name": null,
+  "customer_address": null,
+  "currency": "ZMW",
+  "line_items": [
+    {
+      "description": "Copper cable roll",
+      "quantity": 6,
+      "unit_price": "750.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "PVC pipes",
+      "quantity": 20,
+      "unit_price": "140.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "7300.00",
+  "tax": "1168.00",
+  "discount": "0.00",
+  "total": "8468.00",
+  "payment_terms": null
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "David Osei",
+  "email": "david.osei@example.com",
+  "phone": "+233 24 555 0134",
+  "location": "Accra, Ghana",
+  "professional_summary": null,
+  "technical_skills": [
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "CSS"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "University of Ghana",
+      "degree": "BSc Computer Science",
+      "field_of_study": "Computer Science",
+      "year": "2019",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Frontend Developer",
+      "company": "WebWorks Studio",
+      "location": "Accra",
+      "start": "2020",
+      "end": "2023",
+      "description": "Built marketing sites and dashboards.",
+      "skills_used": [
+        "React"
+      ]
+    },
+    {
+      "title": "Senior Frontend Developer",
+      "company": "CloudNine Africa",
+      "location": "Accra",
+      "start": "2023",
+      "end": "present",
+      "description": "Leads the design-system work.",
+      "skills_used": [
+        "TypeScript",
+        "React"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Shopfront Kit",
+      "description": "Reusable storefront components.",
+      "technologies": [
+        "React",
+        "TypeScript"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Meta Frontend Developer",
+      "issuer": "Meta",
+      "year": "2022",
+      "expiry": null
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "French",
+      "proficiency": "Intermediate"
+    }
+  ]
+}

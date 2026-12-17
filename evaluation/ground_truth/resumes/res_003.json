@@ -1,0 +1,45 @@
+{
+  "full_name": "Grace Tembo",
+  "email": "grace.tembo@example.com",
+  "phone": "+260 966 210 884",
+  "location": "Kitwe, Zambia",
+  "professional_summary": "Final-year computer science student interested in data tools and educational technology.",
+  "technical_skills": [
+    "Python",
+    "pandas",
+    "HTML",
+    "CSS"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Copperbelt University",
+      "degree": "BSc Computer Science",
+      "field_of_study": "Computer Science",
+      "year": "2024",
+      "grade": null
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "name": "Study Planner",
+      "description": "Weekly study schedule generator.",
+      "technologies": [
+        "Python",
+        "pandas"
+      ],
+      "url": null
+    },
+    {
+      "name": "Quiz App",
+      "description": "Multiple-choice quiz runner for revision.",
+      "technologies": [
+        "JavaScript"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [],
+  "languages": []
+}

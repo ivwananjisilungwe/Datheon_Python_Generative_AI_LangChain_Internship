@@ -1,0 +1,21 @@
+Danube Consulting GmbH
+Maximilianstrasse 5, Munich, Germany
+
+INVOICE DC-2026-09
+Date: 2026-04-01
+Due date: 2026-05-01
+
+Billed to: Alpen Retail Group
+Salzburg, Austria
+
+Items:
+- Strategy workshop day x2 @ EUR 850.00 (discount EUR 100.00)
+- Market research report x1 @ EUR 2400.00
+- Travel expenses x3 @ EUR 120.00
+
+Subtotal: EUR 4360.00
+Tax: EUR 828.40
+Discount: EUR 200.00
+Total: EUR 4988.40
+
+Payment terms: 30% upfront, balance Net 14

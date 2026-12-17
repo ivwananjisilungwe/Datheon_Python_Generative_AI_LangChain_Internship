@@ -1,0 +1,48 @@
+{
+  "full_name": "Misozi Chileya",
+  "email": null,
+  "phone": null,
+  "location": "Mzuzu, Malawi",
+  "professional_summary": null,
+  "technical_skills": [
+    "Teaching",
+    "Lesson planning"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Mzuzu University",
+      "degree": "Bachelor of Education",
+      "field_of_study": "Education",
+      "year": "2019",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Teacher",
+      "company": "Hilltop Secondary School",
+      "location": "Mzuzu",
+      "start": "2020",
+      "end": "present",
+      "description": "Teaches mathematics forms 1-4.",
+      "skills_used": []
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "Bemba",
+      "proficiency": "Native"
+    },
+    {
+      "name": "Nyanja",
+      "proficiency": "Fluent"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "supplier_name": "Danube Consulting GmbH",
+  "invoice_number": "DC-2026-09",
+  "invoice_date": "2026-04-01",
+  "due_date": "2026-05-01",
+  "supplier_address": "Maximilianstrasse 5, Munich, Germany",
+  "customer_name": "Alpen Retail Group",
+  "customer_address": "Salzburg, Austria",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Strategy workshop day",
+      "quantity": 2,
+      "unit_price": "850.00",
+      "discount": "100.00"
+    },
+    {
+      "description": "Market research report",
+      "quantity": 1,
+      "unit_price": "2400.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Travel expenses",
+      "quantity": 3,
+      "unit_price": "120.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "4360.00",
+  "tax": "828.40",
+  "discount": "200.00",
+  "total": "4988.40",
+  "payment_terms": "30% upfront, balance Net 14"
+}

@@ -1,0 +1,47 @@
+{
+  "supplier_name": "BuildRight Materials Ltd",
+  "invoice_number": "BR-1207",
+  "invoice_date": "2026-08-02",
+  "due_date": "2026-09-01",
+  "supplier_address": "Industrial Area, Lusaka, Zambia",
+  "customer_name": "Chilanga Construction Co",
+  "customer_address": null,
+  "currency": "ZMW",
+  "line_items": [
+    {
+      "description": "Cement bags",
+      "quantity": 100,
+      "unit_price": "85.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Roofing sheets",
+      "quantity": 40,
+      "unit_price": "320.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Nails (box)",
+      "quantity": 60,
+      "unit_price": "45.00",
+      "discount": "200.00"
+    },
+    {
+      "description": "Timber planks",
+      "quantity": 80,
+      "unit_price": "60.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Paint litres",
+      "quantity": 35,
+      "unit_price": "110.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "32450.00",
+  "tax": "5192.00",
+  "discount": "1000.00",
+  "total": "36642.00",
+  "payment_terms": "50% deposit, balance on delivery"
+}

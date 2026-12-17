@@ -1,0 +1,38 @@
+{
+  "full_name": "Joseph Mwanza",
+  "email": "joseph.mwanza@example.com",
+  "phone": "+260 977 884 120",
+  "location": "Chipata, Zambia",
+  "professional_summary": "Agricultural technician supporting smallholder irrigation schemes.",
+  "technical_skills": [
+    "Drip irrigation",
+    "Soil testing",
+    "Farm records"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "Zambia Agriculture College",
+      "degree": "Diploma in Agriculture",
+      "field_of_study": null,
+      "year": "2020",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Agricultural Technician",
+      "company": "Eastern Agro Support",
+      "location": "Chipata",
+      "start": "2021",
+      "end": "present",
+      "description": "Installed and maintained drip lines for 30 farms.",
+      "skills_used": [
+        "Irrigation"
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": []
+}

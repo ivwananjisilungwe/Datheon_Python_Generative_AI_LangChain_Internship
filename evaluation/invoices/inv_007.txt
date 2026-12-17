@@ -1,0 +1,7 @@
+Zambezi Wholesale Depot | Invoice ZWD-88 | 11/03/2026
+Maize meal 25kg x20 @ ZMW 300.00
+Sugar 10kg x10 @ ZMW 180.00
+
+Subtotal: ZMW 7200.00
+Tax: ZMW 1152.00
+Total: ZMW 8352.00

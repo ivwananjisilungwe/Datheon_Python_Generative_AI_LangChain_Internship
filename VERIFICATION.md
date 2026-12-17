@@ -122,36 +122,37 @@ git branch --show-current  # main
 
 ### Task 1: Structured Extractor
 ```bash
-# Mock extraction
-python -m tasks.task1_extractor.main --input sample_documents/invoice_sample.pdf --schema invoice --mock
+# Mock extraction (offline, labelled) — exit 0
+python -m tasks.task1_structured_extraction --type invoice --input examples/invoices/invoice_001.txt --provider mock
+python -m tasks.task1_structured_extraction --type resume --input examples/resumes/resume_001.txt --provider mock --output outputs/resume_001.json
 
-# Live extraction (requires key)
-python -m tasks.task1_extractor.main --input sample_documents/invoice_sample.pdf --schema invoice
+# Live extraction (requires a free-tier GEMINI_API_KEY in .env + verified model)
+python -m tasks.task1_structured_extraction --type invoice --input examples/invoices/invoice_001.txt --provider gemini
 
-# Output validation
-python -c "
-import json
-from tasks.task1_extractor.extractor import extract_invoice
-result = extract_invoice('sample_documents/invoice_sample.pdf', mock=True)
-print(json.dumps(result.model_dump(), indent=2))
-"
+# Evaluation (mock plumbing / mock-oracle / genuine kept separate)
+python -m tasks.task1_structured_extraction.evaluate --provider mock
+
+# Foundation smoke entry point (still supported)
+python -m tasks.task1_extractor.main --mock
 ```
 
+Exit codes: `0` valid, `2` validation failed (JSON still printed), `1` usage/provider error.
+
 **Expected Invoice Fields:**
-- vendor_name (str)
+- supplier_name (str)
 - invoice_date (date)
 - invoice_number (str)
-- line_items (list[Item])
+- line_items (list[LineItem])
 - subtotal (Decimal)
 - tax (Decimal)
 - total (Decimal)
 - currency (str)
 
 **Expected Resume Fields:**
-- name (str)
-- email (EmailStr)
+- full_name (str)
+- email (str | None)
 - phone (str | None)
-- skills (list[str])
+- technical_skills (list[str])
 - experience (list[Experience])
 - education (list[Education])
 

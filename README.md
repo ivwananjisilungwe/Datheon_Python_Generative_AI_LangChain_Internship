@@ -116,8 +116,13 @@ cp .env.example .env
 ### Run Tasks (once implemented)
 
 ```bash
-# Task 1: Structured extraction
-python -m tasks.task1_extractor.main --input sample_documents/invoice.pdf --schema invoice
+# Task 1: Structured extraction (implemented; see docs/TASK1.md)
+python -m tasks.task1_structured_extraction --type invoice --input examples/invoices/invoice_001.txt --provider mock
+python -m tasks.task1_structured_extraction --type resume --input examples/resumes/resume_001.txt --provider mock --output outputs/resume_001.json
+python -m tasks.task1_structured_extraction --type invoice --input examples/invoices/invoice_001.txt --provider gemini
+
+# Task 1: Evaluation (mock plumbing / oracle / genuine modes kept separate)
+python -m tasks.task1_structured_extraction.evaluate --provider mock
 
 # Task 2: RAG Q&A
 python -m tasks.task2_rag.main --query "What is the refund policy?" --docs sample_documents/
@@ -151,7 +156,7 @@ pytest --cov=src/datheon --cov-report=html
 
 | Provider | SDK | Free Tier | Status |
 |----------|-----|-----------|--------|
-| Google Gemini | `google-generativeai` | ✅ 15 RPM, 1M tokens/day | Ready |
+| Google Gemini | `google-genai` (current SDK) | Free tier exists — verify the exact model ID in AI Studio | Implemented; live check pending a free key in `.env` |
 | OpenAI | `openai` | ❌ Requires credits | Available |
 
 **Current configuration:** Gemini primary (free tier). Mock providers implemented for deterministic offline testing.

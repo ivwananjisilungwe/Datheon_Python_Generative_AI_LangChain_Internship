@@ -1,0 +1,92 @@
+{
+  "full_name": "Samuel Adeyemi",
+  "email": "samuel.adeyemi@example.com",
+  "phone": "+234 80 5555 0142",
+  "location": "Lagos, Nigeria",
+  "professional_summary": "Backend engineer focused on payments reliability and developer tooling.",
+  "technical_skills": [
+    "Python",
+    "PostgreSQL",
+    "Redis",
+    "Docker"
+  ],
+  "soft_skills": [
+    "Mentoring",
+    "Incident response"
+  ],
+  "education": [
+    {
+      "institution": "University of Lagos",
+      "degree": "BSc Systems Engineering",
+      "field_of_study": "Systems Engineering",
+      "year": "2016",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Backend Engineer",
+      "company": "PayBridge",
+      "location": "Lagos",
+      "start": "2018",
+      "end": "2021",
+      "description": "Built settlement jobs.",
+      "skills_used": [
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "PayBridge",
+      "location": "Lagos",
+      "start": "2021",
+      "end": "2023",
+      "description": "Owned payouts service.",
+      "skills_used": [
+        "Python",
+        "Redis"
+      ]
+    },
+    {
+      "title": "Staff Engineer",
+      "company": "NorthPay",
+      "location": "Lagos",
+      "start": "2023",
+      "end": "present",
+      "description": "Platform reliability programme.",
+      "skills_used": [
+        "Docker",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Open Ledger",
+      "description": "Double-entry ledger library.",
+      "technologies": [
+        "Python"
+      ],
+      "url": "https://example.com/open-ledger"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Application Developer",
+      "issuer": "CNCF",
+      "year": "2023",
+      "expiry": null
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Native"
+    },
+    {
+      "name": "Yoruba",
+      "proficiency": "Fluent"
+    }
+  ]
+}

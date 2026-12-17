@@ -1,0 +1,43 @@
+{
+  "full_name": "Fiona Graham",
+  "email": "fiona.graham@example.com",
+  "phone": "+44 161 555 0188",
+  "location": null,
+  "professional_summary": "Marketing executive with analytics experience in retail.",
+  "technical_skills": [
+    "Excel",
+    "SQL",
+    "Campaign analytics"
+  ],
+  "soft_skills": [],
+  "education": [
+    {
+      "institution": "University of Manchester",
+      "degree": "BA Marketing",
+      "field_of_study": "Marketing",
+      "year": "2021",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Marketing Executive",
+      "company": "HighStreet Retail",
+      "location": null,
+      "start": "2021",
+      "end": "present",
+      "description": "Reported weekly campaign performance.",
+      "skills_used": [
+        "SQL"
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Native"
+    }
+  ]
+}

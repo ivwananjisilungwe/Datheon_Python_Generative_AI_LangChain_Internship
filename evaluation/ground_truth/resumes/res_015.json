@@ -1,0 +1,57 @@
+{
+  "full_name": "Danny Phiri",
+  "email": "danny.phiri@example.com",
+  "phone": null,
+  "location": "Lusaka, Zambia",
+  "professional_summary": "Freelance graphic designer for local businesses and events.",
+  "technical_skills": [
+    "Illustrator",
+    "Photoshop",
+    "Branding"
+  ],
+  "soft_skills": [],
+  "education": [],
+  "experience": [
+    {
+      "title": "Freelance Designer",
+      "company": "Self-employed",
+      "location": "Lusaka",
+      "start": "2022",
+      "end": "present",
+      "description": "Brand identities for 25+ clients.",
+      "skills_used": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Kafue Coffee Rebrand",
+      "description": "Packaging and menu design.",
+      "technologies": [
+        "Illustrator"
+      ],
+      "url": "https://example.com/kafue"
+    },
+    {
+      "name": "Festival Poster Series",
+      "description": "Twelve-poster print series.",
+      "technologies": [
+        "Photoshop"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Adobe Certified Professional",
+      "issuer": "Adobe",
+      "year": "2023",
+      "expiry": null
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    }
+  ]
+}

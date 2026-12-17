@@ -1,0 +1,22 @@
+BuildRight Materials Ltd
+Industrial Area, Lusaka, Zambia
+
+INVOICE BR-1207
+Date: 02/08/2026
+Due date: 01/09/2026
+
+Billed to: Chilanga Construction Co
+
+Items:
+- Cement bags x100 @ ZMW 85.00
+- Roofing sheets x40 @ ZMW 320.00
+- Nails (box) x60 @ ZMW 45.00 (discount ZMW 200.00)
+- Timber planks x80 @ ZMW 60.00
+- Paint litres x35 @ ZMW 110.00
+
+Subtotal: ZMW 32450.00
+Tax: ZMW 5192.00
+Discount: ZMW 1000.00
+Total: ZMW 36642.00
+
+Payment terms: 50% deposit, balance on delivery

@@ -1,0 +1,19 @@
+Kafue Office Supplies Ltd
+Plot 12, Kabulonga, Lusaka, Zambia
+
+INVOICE KOS-2042
+Date: 05/01/2026
+Due date: 04/02/2026
+
+Billed to: Mulungushi University
+Great East Road Campus, Kabwe, Zambia
+
+Items:
+- Exercise books x50 @ ZMW 25.00
+- Ballpoint pens (box of 50) x10 @ ZMW 80.00
+
+Subtotal: ZMW 2050.00
+Tax: ZMW 328.00
+Total: ZMW 2378.00
+
+Payment terms: Net 30 days

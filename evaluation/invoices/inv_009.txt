@@ -1,0 +1,11 @@
+From: Thames Office Ltd
+Subject: Invoice TH-12
+Date: 3 April 2026
+Due: 3 May 2026
+Customer: North Legal LLP
+
+Items supplied:
+1. Legal pads (pack) - 25 x GBP 6.00
+
+Subtotal: GBP 150.00
+Total: GBP 150.00

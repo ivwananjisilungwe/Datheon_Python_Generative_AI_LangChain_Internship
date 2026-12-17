@@ -1,0 +1,310 @@
+[
+  {
+    "id": "inv_001",
+    "type": "invoice",
+    "path": "invoices/inv_001.txt",
+    "ground_truth": "ground_truth/invoices/inv_001.json",
+    "tags": [
+      "complete",
+      "multi_item",
+      "tax"
+    ]
+  },
+  {
+    "id": "inv_002",
+    "type": "invoice",
+    "path": "invoices/inv_002.txt",
+    "ground_truth": "ground_truth/invoices/inv_002.json",
+    "tags": [
+      "complete",
+      "zmw",
+      "tax",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "inv_003",
+    "type": "invoice",
+    "path": "invoices/inv_003.txt",
+    "ground_truth": "ground_truth/invoices/inv_003.json",
+    "tags": [
+      "missing_fields"
+    ]
+  },
+  {
+    "id": "inv_004",
+    "type": "invoice",
+    "path": "invoices/inv_004.txt",
+    "ground_truth": "ground_truth/invoices/inv_004.json",
+    "tags": [
+      "zmw",
+      "tax",
+      "missing_fields",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "inv_005",
+    "type": "invoice",
+    "path": "invoices/inv_005.txt",
+    "ground_truth": "ground_truth/invoices/inv_005.json",
+    "tags": [
+      "complete",
+      "multi_item",
+      "line_discount",
+      "discount",
+      "tax"
+    ]
+  },
+  {
+    "id": "inv_006",
+    "type": "invoice",
+    "path": "invoices/inv_006.txt",
+    "ground_truth": "ground_truth/invoices/inv_006.json",
+    "tags": [
+      "inconsistent_total"
+    ]
+  },
+  {
+    "id": "inv_007",
+    "type": "invoice",
+    "path": "invoices/inv_007.txt",
+    "ground_truth": "ground_truth/invoices/inv_007.json",
+    "tags": [
+      "inconsistent_subtotal",
+      "zmw",
+      "tax",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "inv_008",
+    "type": "invoice",
+    "path": "invoices/inv_008.txt",
+    "ground_truth": "ground_truth/invoices/inv_008.json",
+    "tags": [
+      "adversarial",
+      "complete",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "inv_009",
+    "type": "invoice",
+    "path": "invoices/inv_009.txt",
+    "ground_truth": "ground_truth/invoices/inv_009.json",
+    "tags": [
+      "missing_fields",
+      "written_date"
+    ]
+  },
+  {
+    "id": "inv_010",
+    "type": "invoice",
+    "path": "invoices/inv_010.txt",
+    "ground_truth": "ground_truth/invoices/inv_010.json",
+    "tags": [
+      "zmw",
+      "tax",
+      "missing_fields",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "inv_011",
+    "type": "invoice",
+    "path": "invoices/inv_011.txt",
+    "ground_truth": "ground_truth/invoices/inv_011.json",
+    "tags": [
+      "written_date",
+      "tax"
+    ]
+  },
+  {
+    "id": "inv_012",
+    "type": "invoice",
+    "path": "invoices/inv_012.txt",
+    "ground_truth": "ground_truth/invoices/inv_012.json",
+    "tags": [
+      "zmw",
+      "multi_item",
+      "line_discount",
+      "discount",
+      "tax",
+      "complete"
+    ]
+  },
+  {
+    "id": "inv_013",
+    "type": "invoice",
+    "path": "invoices/inv_013.txt",
+    "ground_truth": "ground_truth/invoices/inv_013.json",
+    "tags": [
+      "minimal",
+      "missing_fields",
+      "derived_subtotal"
+    ]
+  },
+  {
+    "id": "inv_014",
+    "type": "invoice",
+    "path": "invoices/inv_014.txt",
+    "ground_truth": "ground_truth/invoices/inv_014.json",
+    "tags": [
+      "multi_item",
+      "tax",
+      "date_format_variant"
+    ]
+  },
+  {
+    "id": "inv_015",
+    "type": "invoice",
+    "path": "invoices/inv_015.txt",
+    "ground_truth": "ground_truth/invoices/inv_015.json",
+    "tags": [
+      "discount",
+      "multi_item"
+    ]
+  },
+  {
+    "id": "res_001",
+    "type": "resume",
+    "path": "resumes/res_001.txt",
+    "ground_truth": "ground_truth/resumes/res_001.json",
+    "tags": [
+      "complete"
+    ]
+  },
+  {
+    "id": "res_002",
+    "type": "resume",
+    "path": "resumes/res_002.txt",
+    "ground_truth": "ground_truth/resumes/res_002.json",
+    "tags": [
+      "missing_contact"
+    ]
+  },
+  {
+    "id": "res_003",
+    "type": "resume",
+    "path": "resumes/res_003.txt",
+    "ground_truth": "ground_truth/resumes/res_003.json",
+    "tags": [
+      "no_experience"
+    ]
+  },
+  {
+    "id": "res_004",
+    "type": "resume",
+    "path": "resumes/res_004.txt",
+    "ground_truth": "ground_truth/resumes/res_004.json",
+    "tags": [
+      "incomplete_dates",
+      "career_change"
+    ]
+  },
+  {
+    "id": "res_005",
+    "type": "resume",
+    "path": "resumes/res_005.txt",
+    "ground_truth": "ground_truth/resumes/res_005.json",
+    "tags": [
+      "complete"
+    ]
+  },
+  {
+    "id": "res_006",
+    "type": "resume",
+    "path": "resumes/res_006.txt",
+    "ground_truth": "ground_truth/resumes/res_006.json",
+    "tags": [
+      "minimal"
+    ]
+  },
+  {
+    "id": "res_007",
+    "type": "resume",
+    "path": "resumes/res_007.txt",
+    "ground_truth": "ground_truth/resumes/res_007.json",
+    "tags": [
+      "adversarial",
+      "complete"
+    ]
+  },
+  {
+    "id": "res_008",
+    "type": "resume",
+    "path": "resumes/res_008.txt",
+    "ground_truth": "ground_truth/resumes/res_008.json",
+    "tags": [
+      "complete"
+    ]
+  },
+  {
+    "id": "res_009",
+    "type": "resume",
+    "path": "resumes/res_009.txt",
+    "ground_truth": "ground_truth/resumes/res_009.json",
+    "tags": [
+      "missing_phone",
+      "overlapping_dates"
+    ]
+  },
+  {
+    "id": "res_010",
+    "type": "resume",
+    "path": "resumes/res_010.txt",
+    "ground_truth": "ground_truth/resumes/res_010.json",
+    "tags": [
+      "different_domain"
+    ]
+  },
+  {
+    "id": "res_011",
+    "type": "resume",
+    "path": "resumes/res_011.txt",
+    "ground_truth": "ground_truth/resumes/res_011.json",
+    "tags": [
+      "no_experience"
+    ]
+  },
+  {
+    "id": "res_012",
+    "type": "resume",
+    "path": "resumes/res_012.txt",
+    "ground_truth": "ground_truth/resumes/res_012.json",
+    "tags": [
+      "complete",
+      "multi_role"
+    ]
+  },
+  {
+    "id": "res_013",
+    "type": "resume",
+    "path": "resumes/res_013.txt",
+    "ground_truth": "ground_truth/resumes/res_013.json",
+    "tags": [
+      "missing_location"
+    ]
+  },
+  {
+    "id": "res_014",
+    "type": "resume",
+    "path": "resumes/res_014.txt",
+    "ground_truth": "ground_truth/resumes/res_014.json",
+    "tags": [
+      "missing_contact",
+      "languages"
+    ]
+  },
+  {
+    "id": "res_015",
+    "type": "resume",
+    "path": "resumes/res_015.txt",
+    "ground_truth": "ground_truth/resumes/res_015.json",
+    "tags": [
+      "freelance",
+      "projects"
+    ]
+  }
+]

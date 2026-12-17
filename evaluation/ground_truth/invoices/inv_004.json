@@ -1,0 +1,29 @@
+{
+  "supplier_name": "Lusaka Fresh Foods",
+  "invoice_number": "LFF-512",
+  "invoice_date": "2026-02-20",
+  "due_date": null,
+  "supplier_address": null,
+  "customer_name": "Sunrise Hotels Ltd",
+  "customer_address": "Lusaka, Zambia",
+  "currency": "ZMW",
+  "line_items": [
+    {
+      "description": "Rice 25kg bags",
+      "quantity": 15,
+      "unit_price": "420.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Cooking oil 2L",
+      "quantity": 30,
+      "unit_price": "95.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "9150.00",
+  "tax": "1464.00",
+  "discount": "0.00",
+  "total": "10614.00",
+  "payment_terms": "Pay on delivery"
+}

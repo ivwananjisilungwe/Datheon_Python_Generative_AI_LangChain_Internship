@@ -1,0 +1,29 @@
+{
+  "supplier_name": "Seine Office SARL",
+  "invoice_number": "SO-44",
+  "invoice_date": "2026-10-02",
+  "due_date": null,
+  "supplier_address": "15 Rue de Lyon, Paris, France",
+  "customer_name": "Cafe Meridian",
+  "customer_address": null,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Espresso cups (pack)",
+      "quantity": 15,
+      "unit_price": "4.50",
+      "discount": "0.00"
+    },
+    {
+      "description": "Paper napkins",
+      "quantity": 20,
+      "unit_price": "2.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "107.50",
+  "tax": "21.50",
+  "discount": "0.00",
+  "total": "129.00",
+  "payment_terms": "Net 15"
+}

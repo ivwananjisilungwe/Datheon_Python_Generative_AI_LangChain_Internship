@@ -1,0 +1,29 @@
+{
+  "supplier_name": "Greenfield Landscapes Ltd",
+  "invoice_number": "GL-73",
+  "invoice_date": "2026-11-20",
+  "due_date": "2026-12-20",
+  "supplier_address": "Plot 4, Lusaka, Zambia",
+  "customer_name": null,
+  "customer_address": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Garden soil bags",
+      "quantity": 45,
+      "unit_price": "9.00",
+      "discount": "0.00"
+    },
+    {
+      "description": "Seedling trays",
+      "quantity": 30,
+      "unit_price": "3.50",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "510.00",
+  "tax": "0.00",
+  "discount": "60.00",
+  "total": "450.00",
+  "payment_terms": null
+}

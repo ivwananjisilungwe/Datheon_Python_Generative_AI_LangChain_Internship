@@ -1,0 +1,18 @@
+Ruth Banda
+Kabwe, Zambia
+Email: ruth.banda@example.com
+
+Technical Skills
+Python, SQLite, Git
+
+Education
+BSc Computer Science, Mulungushi University (2025)
+Field: Computer Science
+
+Projects
+Club Savings Tracker
+- Group savings ledger with monthly reports.
+Technologies: Python, SQLite
+Bus Route Planner
+- Static route lookup for town buses.
+Technologies: JavaScript

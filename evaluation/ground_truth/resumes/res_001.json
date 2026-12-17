@@ -1,0 +1,70 @@
+{
+  "full_name": "Chanda Mwila",
+  "email": "chanda.mwila@example.com",
+  "phone": "+260 977 555 010",
+  "location": "Lusaka, Zambia",
+  "professional_summary": "Software developer with delivery experience in Python web services and reporting tools.",
+  "technical_skills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Django"
+  ],
+  "soft_skills": [
+    "Communication",
+    "Teamwork"
+  ],
+  "education": [
+    {
+      "institution": "Copperbelt University",
+      "degree": "BSc Computer Science",
+      "field_of_study": "Computer Science",
+      "year": "2021",
+      "grade": "Merit"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Developer",
+      "company": "ZamSoft Labs",
+      "location": "Lusaka",
+      "start": "2022",
+      "end": "present",
+      "description": "Built reporting services and maintained a Django API.",
+      "skills_used": [
+        "Python",
+        "Django",
+        "SQL"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Library System",
+      "description": "Catalogue and loans for a school library.",
+      "technologies": [
+        "Python",
+        "SQLite"
+      ],
+      "url": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon",
+      "year": "2024",
+      "expiry": null
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "Bemba",
+      "proficiency": "Native"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+From: Lusaka Fresh Foods
+Subject: Invoice LFF-512
+Date: 20/02/2026
+Customer: Sunrise Hotels Ltd
+
+Items supplied:
+1. Rice 25kg bags - 15 x ZMW 420.00
+2. Cooking oil 2L - 30 x ZMW 95.00
+
+Subtotal: ZMW 9150.00
+Tax: ZMW 1464.00
+Total: ZMW 10614.00
+
+Payment terms: Pay on delivery

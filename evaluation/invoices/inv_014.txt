@@ -1,0 +1,14 @@
+From: Seine Office SARL
+Subject: Invoice SO-44
+Date: 2026/10/02
+Customer: Cafe Meridian
+
+Items supplied:
+1. Espresso cups (pack) - 15 x EUR 4.50
+2. Paper napkins - 20 x EUR 2.00
+
+Subtotal: EUR 107.50
+Tax: EUR 21.50
+Total: EUR 129.00
+
+Payment terms: Net 15

@@ -1,0 +1,23 @@
+{
+  "supplier_name": "Pathfinder Training Ltd",
+  "invoice_number": "PT-31",
+  "invoice_date": "2026-05-10",
+  "due_date": null,
+  "supplier_address": "Suite 3, Lusaka, Zambia",
+  "customer_name": "Northgate College",
+  "customer_address": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Training manuals",
+      "quantity": 40,
+      "unit_price": "15.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "600.00",
+  "tax": "0.00",
+  "discount": "0.00",
+  "total": "650.00",
+  "payment_terms": null
+}

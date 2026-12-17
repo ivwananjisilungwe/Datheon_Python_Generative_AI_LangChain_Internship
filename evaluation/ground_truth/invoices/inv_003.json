@@ -1,0 +1,23 @@
+{
+  "supplier_name": "Harborline Traders",
+  "invoice_number": "HT-77",
+  "invoice_date": "2026-03-12",
+  "due_date": null,
+  "supplier_address": null,
+  "customer_name": null,
+  "customer_address": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Shipping crates",
+      "quantity": 8,
+      "unit_price": "45.00",
+      "discount": "0.00"
+    }
+  ],
+  "subtotal": "360.00",
+  "tax": "0.00",
+  "discount": "0.00",
+  "total": "360.00",
+  "payment_terms": null
+}

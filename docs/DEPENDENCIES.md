@@ -60,3 +60,26 @@ Python 3.14.6 base is the **documented fallback environment** for Phase 00.
 bash scripts/verify_foundation.sh   # ruff + mypy + pytest + secret scan
 pip install -r requirements.txt     # verified-working subset for base env
 ```
+
+## Update — DATHEON-GENAI-01 essential installs (2026-12-17, actual)
+
+One bounded install into the Anaconda base environment (Python 3.14.6)
+succeeded, covering only Task 1 essentials:
+
+| Package | Verified version | Evidence |
+|---|---|---|
+| `langchain-core` | 1.9.5 | `PromptTemplate`/`ChatPromptTemplate` executed successfully |
+| `pypdf` | 7.4.0 | Blank-PDF scanned-document path tested; text loader active |
+| `google-genai` | 3.11.1 | Current Gemini SDK; `Client(api_key="")` raises a clear error |
+
+Notes:
+- `pyproject.toml` now pins `google-genai>=3.0` (the legacy
+  `google-generativeai==0.8.6` SDK is deprecated and has no cp314 wheels;
+  the provider code targets the current SDK with lazy imports).
+- Full `langchain`, `openai`, Chroma/FAISS/Streamlit stacks were **not**
+  installed in this mission (out of Task 1 scope / K0). The OpenAI provider
+  boundary raises an actionable `ProviderError` until `openai` is installed.
+- Live Gemini verification still requires a free-tier key in `.env`
+  (currently empty) and re-verification that `GEMINI_MODEL` is a currently
+  free-tier-eligible model in AI Studio — the historical default
+  `gemini-1.5-flash` is not on Google's Dec 2026 free list.

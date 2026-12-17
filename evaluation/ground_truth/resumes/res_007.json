@@ -1,0 +1,56 @@
+{
+  "full_name": "Sarah Mitchell",
+  "email": "sarah.mitchell@example.com",
+  "phone": "+44 20 7946 0958",
+  "location": "London, UK",
+  "professional_summary": "Product designer specialising in accessible finance dashboards.",
+  "technical_skills": [
+    "Figma",
+    "HTML",
+    "CSS",
+    "Accessibility"
+  ],
+  "soft_skills": [
+    "User research"
+  ],
+  "education": [
+    {
+      "institution": "University of Greenwich",
+      "degree": "BA Graphic Design",
+      "field_of_study": "Graphic Design",
+      "year": "2019",
+      "grade": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Product Designer",
+      "company": "Northwind Finance",
+      "location": "London",
+      "start": "2020",
+      "end": "present",
+      "description": "Designed dashboard flows used by 40k customers.",
+      "skills_used": [
+        "Figma",
+        "Accessibility"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Budget Planner UI",
+      "description": "Accessible budgeting interface.",
+      "technologies": [
+        "Figma"
+      ],
+      "url": "https://example.com/budget-ui"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "name": "English",
+      "proficiency": "Native"
+    }
+  ]
+}
